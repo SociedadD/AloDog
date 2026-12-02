@@ -1,0 +1,61 @@
+
+        /* Estilos personalizados para animaciones, scrollbars y efectos visuales */
+        body {
+            background-color: #121212;
+            color: #FFFFFF;
+            overflow-x: hidden;
+        }
+
+        /* Transiciones suaves entre vistas SPA */
+        .view-section {
+            display: none;
+            animation: fadeSlideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .view-section.active {
+            display: block;
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Animación flotante para elementos destacados */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1.5deg); }
+        }
+
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #121212;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333333;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FFB703;
+        }
+
+        /* Efecto de brillo sutil en botones CTA */
+        .btn-glow:hover {
+            box-shadow: 0 0 22px rgba(230, 57, 70, 0.55);
+        }
+        .btn-yellow-glow:hover {
+            box-shadow: 0 0 22px rgba(255, 183, 3, 0.45);
+        }
